@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>proyecto-vanilla</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <h1 id="title">Manipulando DOM</h1>
+    <div class="main-div">
+      Imagen de ejemplo: <br>
+      <img src="src/javascript.svg" alt="Imagen original">
+    </div>
+    <div class="old-div">
+      Este div se eliminara
+    </div>
+
+    <input type="text" id="filterInput" placeholder="Escribe tu nombre">
+
+    <ul class="list">
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>Ruby</li>
+      <li>Java</li>
+      <li>PHP</li>
+    </ul>
+
+    <button>Presiona aqui</button>
+
+    <div>
+      <input type="text" id="itemInput" placeholder="Escribe algo aqui">
+      <button id="addButton">Añadir</button>
+      <ul id="dynamicList"></ul>
+    </div>
+
+    <div id="draggable" draggable="true">Arrastrame!</div>
+    <div id="dropzone">Zona para soltar</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
